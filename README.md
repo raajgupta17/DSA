@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/raajgupta17/DSA/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/raajgupta17/DSA/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/raajgupta17/DSA/tree/master/0445-add-two-numbers-ii) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0669-trim-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0669-trim-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/raajgupta17/DSA/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [1603-design-parking-system](https://github.com/raajgupta17/DSA/tree/master/1603-design-parking-system) |
 ## Monotonic Stack
@@ -367,10 +371,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0669-trim-a-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0669-trim-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/raajgupta17/DSA/tree/master/0014-longest-common-prefix) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
