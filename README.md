@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/raajgupta17/DSA/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/raajgupta17/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/raajgupta17/DSA/tree/master/0704-binary-search) |
+| [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
 | [0867-transpose-matrix](https://github.com/raajgupta17/DSA/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/raajgupta17/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/raajgupta17/DSA/tree/master/0922-sort-array-by-parity-ii) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/raajgupta17/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/raajgupta17/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/raajgupta17/DSA/tree/master/0704-binary-search) |
+| [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/raajgupta17/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raajgupta17/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Divide and Conquer
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/raajgupta17/DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
 | [1603-design-parking-system](https://github.com/raajgupta17/DSA/tree/master/1603-design-parking-system) |
 ## Monotonic Stack
 |  |
@@ -382,4 +385,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/raajgupta17/DSA/tree/master/0173-binary-search-tree-iterator) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
+## Ordered Set
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
