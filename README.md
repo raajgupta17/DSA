@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raajgupta17/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/raajgupta17/DSA/tree/master/0136-single-number) |
+| [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/raajgupta17/DSA/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/raajgupta17/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/raajgupta17/DSA/tree/master/0283-move-zeroes) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/raajgupta17/DSA/tree/master/0125-valid-palindrome) |
+| [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/raajgupta17/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/raajgupta17/DSA/tree/master/0709-to-lower-case) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/raajgupta17/DSA/tree/master/0011-container-with-most-water) |
+| [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raajgupta17/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1927-sum-game](https://github.com/raajgupta17/DSA/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raajgupta17/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/raajgupta17/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/raajgupta17/DSA/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0349-intersection-of-two-arrays](https://github.com/raajgupta17/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/raajgupta17/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/raajgupta17/DSA/tree/master/0905-sort-array-by-parity) |
