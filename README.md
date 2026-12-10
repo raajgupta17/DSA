@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/raajgupta17/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/raajgupta17/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raajgupta17/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/raajgupta17/DSA/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/raajgupta17/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3457-eat-pizzas](https://github.com/raajgupta17/DSA/tree/master/3457-eat-pizzas) |
 ## Hash Table
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/raajgupta17/DSA/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raajgupta17/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/raajgupta17/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/raajgupta17/DSA/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 ## Greedy
 |  |
 | ------- |
