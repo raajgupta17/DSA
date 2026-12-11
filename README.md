@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/raajgupta17/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/raajgupta17/DSA/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/raajgupta17/DSA/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/raajgupta17/DSA/tree/master/0344-reverse-string) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/raajgupta17/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/raajgupta17/DSA/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
