@@ -344,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0669-trim-a-binary-search-tree) |
+| [0841-keys-and-rooms](https://github.com/raajgupta17/DSA/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/raajgupta17/DSA/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/raajgupta17/DSA/tree/master/0841-keys-and-rooms) |
 ## Binary Tree
 |  |
 | ------- |
@@ -412,4 +414,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raajgupta17/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/raajgupta17/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/raajgupta17/DSA/tree/master/0039-combination-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/raajgupta17/DSA/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
