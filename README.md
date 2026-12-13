@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/raajgupta17/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/raajgupta17/DSA/tree/master/0649-dota2-senate) |
 | [0709-to-lower-case](https://github.com/raajgupta17/DSA/tree/master/0709-to-lower-case) |
 | [0856-score-of-parentheses](https://github.com/raajgupta17/DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raajgupta17/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/raajgupta17/DSA/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
+| [0649-dota2-senate](https://github.com/raajgupta17/DSA/tree/master/0649-dota2-senate) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raajgupta17/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1927-sum-game](https://github.com/raajgupta17/DSA/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raajgupta17/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/raajgupta17/DSA/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/raajgupta17/DSA/tree/master/0641-design-circular-deque) |
+| [0649-dota2-senate](https://github.com/raajgupta17/DSA/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 ## Tree
 |  |
