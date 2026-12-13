@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/raajgupta17/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/raajgupta17/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/raajgupta17/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/raajgupta17/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/raajgupta17/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/raajgupta17/DSA/tree/master/0454-4sum-ii) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/raajgupta17/DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/raajgupta17/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0649-dota2-senate](https://github.com/raajgupta17/DSA/tree/master/0649-dota2-senate) |
 | [0692-top-k-frequent-words](https://github.com/raajgupta17/DSA/tree/master/0692-top-k-frequent-words) |
 | [0709-to-lower-case](https://github.com/raajgupta17/DSA/tree/master/0709-to-lower-case) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raajgupta17/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/raajgupta17/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0547-number-of-provinces](https://github.com/raajgupta17/DSA/tree/master/0547-number-of-provinces) |
 | [0669-trim-a-binary-search-tree](https://github.com/raajgupta17/DSA/tree/master/0669-trim-a-binary-search-tree) |
@@ -425,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0130-surrounded-regions](https://github.com/raajgupta17/DSA/tree/master/0130-surrounded-regions) |
 | [0226-invert-binary-tree](https://github.com/raajgupta17/DSA/tree/master/0226-invert-binary-tree) |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/raajgupta17/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0547-number-of-provinces](https://github.com/raajgupta17/DSA/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/raajgupta17/DSA/tree/master/0841-keys-and-rooms) |
@@ -497,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/raajgupta17/DSA/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/raajgupta17/DSA/tree/master/0841-keys-and-rooms) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/raajgupta17/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -505,10 +510,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/raajgupta17/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/raajgupta17/DSA/tree/master/0130-surrounded-regions) |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/raajgupta17/DSA/tree/master/0547-number-of-provinces) |
 ## Shortest Path
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/raajgupta17/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Dijkstra's Algorithm
 |  |
@@ -517,10 +524,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/raajgupta17/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Floyd–Warshall Algorithm
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/raajgupta17/DSA/tree/master/0399-evaluate-division) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/raajgupta17/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Data Stream
 |  |
