@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/raajgupta17/DSA/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/raajgupta17/DSA/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/raajgupta17/DSA/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/raajgupta17/DSA/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/raajgupta17/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/raajgupta17/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/raajgupta17/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/raajgupta17/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0622-design-circular-queue](https://github.com/raajgupta17/DSA/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/raajgupta17/DSA/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/raajgupta17/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/raajgupta17/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/raajgupta17/DSA/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/raajgupta17/DSA/tree/master/0641-design-circular-deque) |
 | [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 ## Tree
 |  |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0295-find-median-from-data-stream](https://github.com/raajgupta17/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0622-design-circular-queue](https://github.com/raajgupta17/DSA/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/raajgupta17/DSA/tree/master/0641-design-circular-deque) |
 | [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
 | [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/raajgupta17/DSA/tree/master/1603-design-parking-system) |
