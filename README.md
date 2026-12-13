@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/raajgupta17/DSA/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/raajgupta17/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/raajgupta17/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0867-transpose-matrix](https://github.com/raajgupta17/DSA/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/raajgupta17/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/raajgupta17/DSA/tree/master/0922-sort-array-by-parity-ii) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/raajgupta17/DSA/tree/master/0179-largest-number) |
 | [0621-task-scheduler](https://github.com/raajgupta17/DSA/tree/master/0621-task-scheduler) |
 | [0649-dota2-senate](https://github.com/raajgupta17/DSA/tree/master/0649-dota2-senate) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/raajgupta17/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raajgupta17/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1927-sum-game](https://github.com/raajgupta17/DSA/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raajgupta17/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/raajgupta17/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0621-task-scheduler](https://github.com/raajgupta17/DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/raajgupta17/DSA/tree/master/0692-top-k-frequent-words) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/raajgupta17/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0905-sort-array-by-parity](https://github.com/raajgupta17/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/raajgupta17/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/raajgupta17/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/raajgupta17/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0621-task-scheduler](https://github.com/raajgupta17/DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/raajgupta17/DSA/tree/master/0692-top-k-frequent-words) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/raajgupta17/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [1046-last-stone-weight](https://github.com/raajgupta17/DSA/tree/master/1046-last-stone-weight) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raajgupta17/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Queue
