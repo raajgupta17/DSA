@@ -334,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/raajgupta17/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 ## Tree
 |  |
 | ------- |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/raajgupta17/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0295-find-median-from-data-stream](https://github.com/raajgupta17/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0729-my-calendar-i](https://github.com/raajgupta17/DSA/tree/master/0729-my-calendar-i) |
+| [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/raajgupta17/DSA/tree/master/1603-design-parking-system) |
 ## Monotonic Stack
 |  |
@@ -468,4 +470,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/raajgupta17/DSA/tree/master/0295-find-median-from-data-stream) |
+| [0933-number-of-recent-calls](https://github.com/raajgupta17/DSA/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
